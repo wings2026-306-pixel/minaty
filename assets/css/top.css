@@ -1,0 +1,469 @@
+@charset "utf-8";
+
+.btn_home {
+  a {
+    color: #0c66ab;
+  }
+}
+
+/* スワイパー */
+.swiper {
+  margin: 0 auto 70px;
+  position: relative;
+}
+
+/* 見えないところで、皆様の生活を支えています。 */
+.lead_h2 {
+  color: #0c66ab;
+  font-size: 2.8rem;
+  margin: 0 auto 50px;
+}
+
+.section_lead {
+  width: 940px;
+  margin: 0 auto 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .lead_p {
+    width: 430px;
+  }
+
+  p {
+    line-height: 2;
+  }
+}
+
+/* COMPANY　企業情報 */
+.company_p {
+  width: 410px;
+
+  span {
+    font-size: 4.8rem;
+    margin-right: 30px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    margin: 0 auto 50px;
+  }
+
+  p {
+    line-height: 2;
+  }
+
+  p + p {
+    margin-top: 50px;
+  }
+}
+
+.company_fl {
+  width: 940px;
+  margin: 0 auto 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 画像重ね */
+.company_img {
+  position: relative;
+  width: 309px;
+  height: 209px;
+}
+
+.company_img img {
+  position: absolute;
+}
+
+.company_img img:nth-child(2) {
+  top: 100px;
+  right: 150px;
+}
+
+/* 企業情報-btn */
+.btn_company {
+  width: 150px;
+  text-align: center;
+
+  a {
+    display: flex;
+    padding: 5px 10px 5px 20px;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 2;
+    color: #fff;
+    background-color: #0c66ab;
+    /* 角の丸み */
+    border-radius: 9999px;
+  }
+}
+
+.section_company {
+  width: 100%;
+  margin: 0 auto 70px;
+  padding: 50px 0;
+  background-color: #f5f6f8;
+}
+
+/* PERFORMANCE　実績紹介 */
+/* ttl_com_1 */
+.ttl_com_1 {
+  margin: 0 auto 30px;
+  font-size: 1.8rem;
+  text-align: center;
+  line-height: 1.8;
+
+  span {
+    display: block;
+    font-size: 4.8rem;
+  }
+}
+
+/* レイアウト */
+.works_layout {
+  margin: 0 auto 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 205px);
+  justify-content: space-between;
+
+  img {
+    margin-bottom: 10px;
+  }
+
+  figcaption {
+    font-weight: bold;
+  }
+}
+
+/* 実績紹介-btn */
+.btn_works {
+  width: 150px;
+  margin: 0 auto;
+
+  a {
+    display: flex;
+    padding: 5px 10px 5px 20px;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 2;
+    color: #fff;
+    background-color: #0c66ab;
+    /* 角の丸み */
+    border-radius: 9999px;
+  }
+}
+
+.section_works {
+  width: 940px;
+  margin: 0 auto 70px;
+}
+
+/* NEWS　お知らせ */
+/* レイアウト */
+.news_layout {
+  width: 940px;
+  margin: 0 auto 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 205px);
+  justify-content: space-between;
+
+  img {
+    margin-bottom: 15px;
+  }
+
+  h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* SP用のメッセージ */
+.news_sp {
+  display: none;
+}
+
+/* お知らせ-btn */
+.btn_mews {
+  width: 150px;
+  margin: 0 auto;
+
+  a {
+    display: flex;
+    padding: 5px 10px 5px 20px;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 2;
+    color: #fff;
+    background-color: #0c66ab;
+    /* 角の丸み */
+    border-radius: 9999px;
+  }
+}
+
+.section_news {
+  width: 100%;
+  margin: 0 auto 70px;
+  padding: 50px 0;
+  background-color: #f5f6f8;
+}
+
+/* ttel_com_2 ttel_com_3 */
+.ttl_com_2 {
+  font-size: 1.4rem;
+}
+
+.ttl_com_3 {
+  font-size: 1.2rem;
+  width: 77px;
+  padding: 2px;
+  color: #fff;
+  background-color: #0c66ab;
+  text-align: center;
+}
+
+.ttl_com_2,
+.ttl_com_3 {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+/* ブレークポイント＝＝＝＝＝＝＝＝＝ */
+@media screen and (max-width: 640px) {
+  .btn_home {
+    a {
+      color: #0c66ab;
+    }
+  }
+  /* スワイパー */
+  .swiper {
+    margin: -20px auto 50px;
+    height: 250px;
+  }
+
+  /* 見えないところで、皆様の生活を支えています。 */
+  .lead_h2 {
+    color: #0c66ab;
+    font-size: 2.8rem;
+    margin: 0 auto 30px;
+    width: 300vw;
+  }
+
+  .section_lead {
+    width: 95%;
+    margin: 0 auto 50px;
+    display: block;
+
+    .lead_p {
+      width: 100%;
+      margin: 0 auto 30px;
+      padding: 10px 0;
+    }
+
+    p {
+      line-height: 2;
+    }
+  }
+
+  /* COMPANY　企業情報 */
+  .company_p {
+    width: 95%;
+
+    span {
+      display: block;
+      margin: 10px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin: 0 auto 30px;
+      padding: 0 10px;
+    }
+
+    p {
+      line-height: 2;
+      padding: 10px;
+    }
+
+    p + p {
+      margin-top: 30px;
+    }
+  }
+
+  .company_fl {
+    width: 95%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* 画像重ね */
+  .company_img {
+    position: relative;
+    width: 95%;
+    height: 209px;
+  }
+
+  .company_img img {
+    position: absolute;
+    width: 209px;
+    right: 0;
+  }
+
+  .company_img img:nth-child(2) {
+    top: 60px;
+    left: 0;
+  }
+
+  /* 企業情報-btn */
+  .btn_company {
+    width: 150px;
+    margin-bottom: 50px;
+    text-align: center;
+
+    a {
+      display: flex;
+      padding: 5px 10px 5px 20px;
+      justify-content: space-between;
+      align-items: center;
+      line-height: 2;
+      color: #fff;
+      background-color: #0c66ab;
+      /* 角の丸み */
+      border-radius: 9999px;
+    }
+  }
+
+  .section_company {
+    width: 100%;
+    margin: 0 auto 50px;
+    padding: 50px 0;
+    background-color: #f5f6f8;
+  }
+
+  /* PERFORMANCE　実績紹介 */
+  .section_works {
+  }
+
+  /* レイアウト */
+  .works_layout {
+    margin: 0 auto 30px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 155px);
+    justify-content: space-between;
+
+    img {
+      margin-bottom: 10px;
+    }
+  }
+
+  /* 3番目以降非表示 */
+  .works_layout > *:nth-child(n + 3) {
+    display: none;
+  }
+
+  /* 実績紹介-btn */
+  .btn_works {
+    width: 150px;
+    margin: 0 auto;
+
+    a {
+      display: flex;
+      padding: 5px 10px 5px 20px;
+      justify-content: space-between;
+      align-items: center;
+      line-height: 2;
+      color: #fff;
+      background-color: #0c66ab;
+      /* 角の丸み */
+      border-radius: 9999px;
+    }
+  }
+
+  .section_works {
+    width: 100%;
+    margin: 0 auto 70px;
+  }
+
+  /* NEWS　お知らせ */
+  /* レイアウト */
+  .news_layout {
+    width: 90%;
+    margin: 0 auto;
+    display: block;
+    position: relative;
+
+    img {
+      width: 100%;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      margin-bottom: 30px;
+    }
+  }
+
+  /* SP用のメッセージ */
+  .news_sp {
+    display: block;
+    margin: 0 auto 150px;
+    padding: 0 30px;
+    text-align: center;
+  }
+
+  /* 順番逆に */
+
+  /* お知らせ-btn */
+  .btn_mews {
+    width: 150px;
+    margin: 0 auto;
+    display: block;
+    position: absolute;
+    top: 2600px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1002;
+
+    a {
+      display: flex;
+      padding: 5px 10px 5px 20px;
+      justify-content: space-between;
+      align-items: center;
+      line-height: 2;
+      color: #fff;
+      background-color: #0c66ab;
+      /* 角の丸み */
+      border-radius: 9999px;
+    }
+  }
+
+  .section_news {
+    width: 100%;
+    margin: 0 auto 70px;
+    padding: 50px 0;
+    background-color: #f5f6f8;
+  }
+
+  /* ttel_com_2 ttel_com_3 */
+  .ttl_com_2 {
+    font-size: 1.4rem;
+  }
+
+  .ttl_com_3 {
+    font-size: 1.2rem;
+    width: 77px;
+    padding: 2px;
+    color: #fff;
+    background-color: #0c66ab;
+    text-align: center;
+  }
+
+  .ttl_com_2,
+  .ttl_com_3 {
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 15px;
+  }
+}

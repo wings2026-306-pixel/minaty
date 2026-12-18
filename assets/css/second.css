@@ -1,0 +1,563 @@
+@charset "utf-8";
+
+.section_home2 {
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn_about {
+  a {
+    color: #0c66ab;
+  }
+}
+
+.btn_recruit {
+  a {
+    color: #0c66ab;
+  }
+}
+
+.btn_works {
+  a {
+    color: #0c66ab;
+  }
+}
+
+/* ↓---共通---↓ */
+/* COMPANY　企業情報 */
+/* ttl_com_1 */
+.ttl_com_1 {
+  margin: 0 auto 50px;
+  padding: 30px 0;
+  font-size: 1.8rem;
+  text-align: center;
+  line-height: 1.8;
+  background-color: #f5f6f8;
+
+  span {
+    display: block;
+    font-size: 4.8rem;
+  }
+}
+
+/* ご挨拶 */
+/* ttl_com_2 */
+.ttl_com_2 {
+  margin: 0 auto 10px;
+  font-size: 2.4rem;
+  color: #0c66ab;
+}
+
+/* 横線 */
+.line_com_1 {
+  width: 940px;
+  height: 4px;
+  margin: 0 auto 30px;
+  border-top: none;
+  background: linear-gradient(
+    to right,
+    #0c66ab 0%,
+    #0c66ab 30%,
+    #e0e0e0 30%,
+    #e0e0e0 100%
+  );
+}
+
+/* 縦線 */
+.line_com_2 {
+  width: 5px;
+  height: 27px;
+  background-color: #0c66ab;
+}
+
+/* テーブル */
+.table_com {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table_com th,
+.table_com td {
+  padding: 16px 20px;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid #e0e0e0;
+}
+
+.table_com th {
+  width: 180px; /* 見出し列の幅（必要に応じて調整） */
+  background-color: #e3ebf1;
+  font-weight: bold;
+  border-bottom: 1px solid #fff;
+}
+
+.table_com tr:last-child th {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.table_com td {
+  padding-left: 50px;
+  background-color: #ffffff;
+}
+
+/* 青い丸（○）のリスト */
+.table_com ul {
+  margin: 0;
+}
+
+.table_com ul li,
+.table_com ol li {
+  position: relative;
+  padding-left: 16px;
+  font-weight: normal;
+}
+
+.table_com ol {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  counter-reset: item;
+}
+
+.table_com ol li::before {
+  counter-increment: item;
+  content: counter(item) ".";
+  position: absolute;
+  left: 0; /* これで "1." の左端がセルの左端（○と同じ位置）に揃う */
+  top: 0;
+}
+
+.table_com ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #0c66ab;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+/* ↑---共通---↑ */
+
+/* ---about--- */
+/* ご挨拶 */
+.second_company {
+  width: 940px;
+  margin: 0 auto 120px;
+
+  img {
+    width: 435px;
+    margin: 0 auto 30px;
+    display: block;
+  }
+
+  p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+  }
+}
+
+/* 会社概要 */
+.second_company_2 {
+  width: 940px;
+  margin: 0 auto 120px;
+}
+
+/* ---recruit--- */
+/* RECRUIT　募集要項 */
+.second_recruit {
+  width: 100%;
+  background-color: #e3ebf1;
+}
+
+/* 募集要項　応援ボイス */
+/* ul_com_1 */
+.ul_com_1 {
+  width: 940px;
+  margin: -50px auto 50px;
+  padding: 15px 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.col_recruit {
+  a {
+    color: #0c66ab;
+  }
+}
+
+/* マイナビ */
+.recruit_mynav {
+  width: 940px;
+  margin: 0 auto 50px;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f5f6f8;
+
+  img {
+    width: 222px;
+    height: auto;
+  }
+}
+
+/* キャリア採用の募集要項 */
+.recruit_car {
+  width: 940px;
+  margin: 0 auto;
+}
+
+/* 情報システム部門　社内SE */
+/* group_com_1 */
+.group_com_1 {
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  h3 {
+    font-size: 2rem;
+  }
+}
+.table_jo {
+  margin-bottom: 120px;
+}
+
+/* 新卒採用の募集要項 */
+.table_hr {
+  margin-bottom: 50px;
+}
+
+/* 応援ボイス */
+.recruit_voice {
+  width: 940px;
+  margin: 0 auto 120px;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+
+  /* 枠線 */
+  border: 1px solid #e8e8e8;
+
+  /* 背景 */
+
+  background-image: url(../images/recruit/Voice.svg);
+  background-position: right center;
+}
+
+.voice_lead {
+  flex: 1; /* 残りの幅いっぱいに広げる */
+  padding-right: 15px; /* 右枠線から少し離す場合（任意） */
+}
+
+/* 応援ボイス */
+/* voice_sp */
+.voice_sp {
+  width: 120px;
+  padding: 2px 5px;
+  display: block;
+  text-align: center;
+  background-color: #0c66ab;
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.voice_sp::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 10%;
+  border-style: solid;
+  border-width: 12px 6px 0 6px;
+  border-color: #0c66ab transparent;
+}
+
+/* 先輩からのメッセージ */
+/* voice_ttl */
+.voice_ttl {
+  margin: 0 auto 5px;
+  color: #0c66ab;
+  font-size: 3.3rem;
+  font-weight: 700;
+}
+
+/* 実際の現場からのメッセージ */
+/* voice_tx */
+.voice_tx {
+  font-size: 1.4rem;
+}
+
+/* 詳しく見る */
+.btn_sec_recruit {
+  width: fit-content;
+  white-space: nowrap;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  align-items: center;
+  span {
+    color: #0c66ab;
+  }
+}
+
+/* ---recruit--- */
+/* Voice　応援ボイス */
+.col_voice {
+  a {
+    color: #0c66ab;
+  }
+}
+
+/* 先輩からのメッセージ */
+.section_voice {
+  width: 940px;
+  margin: 0 auto 50px;
+}
+
+/* 失敗を恐れず、 挑戦し続ける姿勢が大切 */
+/* 労働環境の整備や福利厚生の充実に 力を入れています */
+.ttl_com_3 {
+  width: 940px;
+  margin: 0 auto 50px;
+  color: #0c66ab;
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+.voice_1 {
+  width: 940px;
+  margin: 0 auto 150px;
+
+  p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+}
+
+.voice_2 {
+  width: 940px;
+  margin: 0 auto 150px;
+
+  p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+  }
+}
+
+/* 回り込み */
+.voice_float {
+  float: right;
+  width: 470px;
+  margin: 0 0 15px 35px;
+  display: block;
+}
+
+.voice_no_float {
+  clear: both;
+  margin-bottom: 30px;
+}
+
+/* ---contact--- */
+/* 入力フォーム */
+.section_contact {
+  width: 940px;
+  margin: 0 auto;
+}
+
+/* news */
+
+/* ---works--- */
+
+/* ブレークポイント＝＝＝＝＝＝＝＝＝ */
+@media screen and (max-width: 640px) {
+  /* ↓---共通---↓ */
+  .section_home2 {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* COMPANY　企業情報 */
+  /* ttl_com_1 */
+  .ttl_com_1 {
+    margin: -20px auto 50px;
+  }
+
+  /* 横線 */
+  .line_com_1 {
+    width: 100%;
+  }
+
+  /* テーブル */
+  .table_com {
+    width: 100%;
+  }
+
+  .is_block {
+    tr,
+    th,
+    td {
+      display: block;
+      width: 100%;
+    }
+  }
+
+  /* ↑---共通---↑ */
+
+  /* ---about--- */
+  /* ご挨拶 */
+  .second_company {
+    width: 90%;
+    margin: 0 auto 120px;
+  }
+
+  /* 会社概要 */
+  .second_company_2 {
+    width: 90%;
+    margin: 0 auto 120px;
+  }
+
+  /* ---recruit--- */
+  /* RECRUIT　募集要項 */
+  .second_recruit {
+    width: 100%;
+    background-color: #e3ebf1;
+  }
+
+  /* 募集要項　応援ボイス */
+  /* ul_com_1 */
+  .ul_com_1 {
+    width: 100%;
+    padding: 15px 60px;
+  }
+
+  /* マイナビ */
+  .recruit_mynav {
+    width: 100%;
+    margin: 0 auto 50px;
+    padding: 30px 20px;
+    display: block;
+
+    p {
+      text-align: center;
+    }
+
+    img {
+      width: 222px;
+      height: auto;
+      margin: 20px auto 0;
+      display: block;
+    }
+  }
+
+  /* キャリア採用の募集要項 */
+  .recruit_car {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  /* 応援ボイス */
+  .recruit_voice {
+    width: 90%;
+    margin: 0 auto 120px;
+    display: block;
+  }
+
+  /* 応援ボイス */
+  /* voice_sp */
+  .voice_sp {
+    width: 120px;
+    margin-top: 10px;
+    padding: 2px 5px;
+    display: block;
+    text-align: center;
+    background-color: #0c66ab;
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    position: relative;
+  }
+
+  /* 先輩からのメッセージ */
+  /* voice_ttl */
+  .voice_ttl {
+    margin: 0 auto 5px;
+    color: #0c66ab;
+    font-size: 3rem;
+    font-weight: 700;
+  }
+
+  /* 実際の現場からのメッセージ */
+  /* voice_tx */
+  .voice_tx {
+    font-size: 1.4rem;
+  }
+
+  /* ---recruit--- */
+  /* Voice　応援ボイス */
+
+  /* 先輩からのメッセージ */
+  .section_voice {
+    width: 90%;
+    margin: 0 auto 50px;
+  }
+
+  /* 失敗を恐れず、 挑戦し続ける姿勢が大切 */
+  /* 労働環境の整備や福利厚生の充実に 力を入れています */
+  .ttl_com_3 {
+    width: 100%;
+    margin: 0 auto 50px;
+    color: #0c66ab;
+    font-size: 2.8rem;
+    font-weight: bold;
+  }
+
+  .voice_1 {
+    width: 90%;
+    margin: 0 auto 150px;
+
+    p {
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+  }
+
+  .voice_2 {
+    width: 90%;
+    margin: 0 auto 150px;
+
+    p {
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+  }
+
+  /* 回り込み */
+  .voice_float {
+    float: none;
+    width: 90%;
+    margin: 0 0 15px 35px;
+    display: block;
+  }
+
+  /* ---contact--- */
+  /* 入力フォーム */
+  .section_contact {
+    width: 90%;
+    margin: 0 auto;
+  }
+}

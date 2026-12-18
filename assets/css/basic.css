@@ -1,0 +1,300 @@
+@charset "utf-8";
+
+/* html／ボディ設定 */
+html {
+  /* 62.5%=10px相当=1rem */
+  font-size: 62.5%;
+}
+
+body {
+  /* 15px相当=1.5rem */
+  font-size: 1.5rem;
+
+  /* リストの黒丸なし */
+  ul li {
+    list-style: none;
+    font-weight: 700;
+  }
+
+  /* リンクの文字色・下線なし */
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+}
+
+/* header */
+header {
+  width: 100%;
+  margin: 0 auto;
+}
+
+header h1 img {
+  width: 165px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* グローバルナビゲーション */
+.list_global {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* SP用の横線 */
+.line_sp {
+  display: none;
+}
+
+/* SP用トグルナビゲーション */
+.toggle {
+  display: none;
+}
+
+.section_home {
+  width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+/* SPのみ */
+.btn_news {
+  display: none;
+}
+
+/* お問い合わせ-btn */
+.btn_contact {
+  width: 150px;
+  text-align: center;
+
+  a {
+    display: flex;
+    padding: 5px 20px;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 2;
+    color: #fff;
+    background-color: #0c66ab;
+    /* 角の丸み */
+    border-radius: 9999px;
+  }
+}
+
+/* aside */
+.section_aside {
+  width: 940px;
+  margin: 0 auto 70px;
+  display: flex;
+  justify-content: space-between;
+}
+
+iframe {
+  width: 450px;
+  height: 207px;
+}
+
+.aside_h2 {
+  h2 {
+    margin-bottom: 30px;
+  }
+  ul {
+    margin-bottom: 30px;
+  }
+}
+
+/* お問い合わせ-btn */
+.btn_aside {
+  width: 150px;
+
+  a {
+    display: flex;
+    padding: 5px 20px;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 2;
+    color: #fff;
+    background-color: #0c66ab;
+    /* 角の丸み */
+    border-radius: 9999px;
+  }
+}
+
+/* footer */
+footer {
+  nav ul {
+    width: 599px;
+    margin: 0 auto;
+    padding: 30px 0;
+    display: flex;
+    gap: 100px;
+  }
+
+  p {
+    width: 154px;
+    margin: 0 auto;
+    padding: 20px 0;
+    font-size: 1.4rem;
+  }
+}
+
+.line {
+  width: 940px;
+  margin: 0 auto;
+  border-top: 1px solid #0c66ab;
+}
+
+/* ブレークポイント＝＝＝＝＝＝＝＝＝ */
+@media screen and (max-width: 640px) {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* header */
+
+  header {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  header h1 img {
+    display: block;
+    width: 165px;
+    height: auto;
+    margin: 0;
+    position: relative;
+  }
+
+  /* SP用トグルナビゲーション */
+  .toggle {
+    position: fixed;
+    z-index: 1001;
+    top: 20px;
+    right: 5%;
+    display: block;
+    width: 45px;
+    height: 45px;
+  }
+
+  /* グローバルナビゲーション */
+  .list_global {
+    /* fixed 固定 */
+    position: fixed;
+    z-index: 1001;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 0;
+    overflow: hidden;
+    background-color: #f5f6f8;
+    transition: all ease 0.6s;
+    padding: 0 20px;
+  }
+
+  /* 開いたとき */
+  .list_global.active {
+    height: 100vh;
+  }
+
+  /* SP用の横線 */
+  .line_sp {
+    display: block;
+    margin: 0 auto 20px;
+    border-top: 1px solid #0c66ab;
+  }
+
+  .section_home {
+    width: 100%;
+    margin: 0 auto;
+    transform: none;
+    display: block;
+    position: static;
+  }
+
+  /* SPのみ */
+  .btn_news {
+    display: block;
+  }
+
+  /* お問い合わせ-btn */
+  .btn_contact {
+    width: 100%;
+    text-align: center;
+
+    a {
+      display: block;
+      padding: 5px 20px;
+      color: #fff;
+      background-color: #0c66ab;
+      /* 角の丸み */
+      border-radius: 9999px;
+    }
+  }
+
+  /* aside */
+  .section_aside {
+    position: relative;
+    width: 90%;
+    margin: 0 auto 30px;
+    padding: 0 0 60px;
+    display: block;
+  }
+
+  iframe {
+    width: 100%;
+    margin: 0 auto;
+    display: block;
+  }
+
+  /* お問い合わせ-btn */
+  .btn_aside {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    margin: 0;
+
+    a {
+      display: flex;
+      padding: 5px 20px;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      color: #fff;
+      background-color: #0c66ab;
+      /* 角の丸み */
+      border-radius: 9999px;
+    }
+  }
+
+  /* footer */
+  footer {
+    nav {
+      display: none;
+    }
+
+    p {
+      width: 100%;
+      margin: 0;
+      padding: 20px 0;
+      font-size: 1.4rem;
+      text-align: center;
+    }
+  }
+
+  .line {
+    width: 100%;
+    margin: 0;
+    border-top: 1px solid #0c66ab;
+  }
+}
