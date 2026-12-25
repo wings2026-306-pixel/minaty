@@ -548,8 +548,273 @@
 }
 
 /* ---news--- */
+/* カテゴリから探す */
+.news_filter {
+  width: 940px;
+  text-align: right;
+  margin: 0 auto 30px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+.filter_select {
+  width: 247px;
+  height: 46px;
+  padding: 2px 10px;
+  border: 1px solid #d9d9d9;
+  border-radius: 5px;
+}
+
+/* レイアウト */
+.news_layout {
+  width: 940px;
+  margin: 0 auto 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 205px);
+  justify-content: space-between;
+
+  img {
+    margin-bottom: 15px;
+  }
+
+  h3 {
+    font-size: 1.6rem;
+    margin-bottom: 60px;
+  }
+}
+
+/* ttl_com_12 ttl_com_13 */
+.ttl_com_12 {
+  font-size: 1.4rem;
+  color: #000;
+}
+
+.ttl_com_13 {
+  font-size: 1.2rem;
+  width: 77px;
+  padding: 2px;
+  color: #fff;
+  background-color: #0c66ab;
+  text-align: center;
+}
+
+.ttl_com_12,
+.ttl_com_13 {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+/* ページネーション */
+.pagination {
+  margin: 0 auto 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ページ-btn */
+.page_btn {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #0c66ab;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #0c66ab;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* 開いているページだけ色を変える（①→②→③と連動） */
+.pagination .page_btn.is-active,
+.pagination .page_btn[aria-current="page"] {
+  background-color: #0c66ab; /* 〇の中の色 */
+  color: #ffffff; /* 文字色 */
+  border-color: #0c66ab;
+}
+
+/* news詳細 */
+/* ttel_com_4 ttel_com_5 */
+.ttl_com_5 {
+  width: 112px;
+  padding: 5px;
+  color: #fff;
+  background-color: #0c66ab;
+  text-align: center;
+}
+
+.ttl_com_4,
+.ttl_com_5 {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 15px;
+}
+
+.news_detail {
+  width: 940px;
+  margin: 0 auto;
+
+  h2 {
+    font-size: 3.6rem;
+    margin-bottom: 80px;
+  }
+}
+
+.news_lead {
+  margin: 40px auto;
+  width: 470px;
+  height: 300px;
+}
+
+/* 一覧へ戻る-btn */
+.btn_list {
+  width: 145px;
+  margin: 0 auto 120px;
+
+  a {
+    display: flex;
+    padding: 5px;
+    gap: 20px;
+    border: 1px solid #d9d9d9;
+    /* 角の丸み */
+    border-radius: 9999px;
+  }
+}
 
 /* ---works--- */
+/* レイアウト */
+.works_layout {
+  width: 940px;
+  margin: 0 auto 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 205px);
+  justify-content: space-between;
+
+  img {
+    margin-bottom: 10px;
+  }
+
+  figcaption {
+    font-weight: bold;
+    margin-bottom: 50px;
+  }
+}
+
+/* works詳細 */
+.section_works {
+  width: 940px;
+  margin: 0 auto 120px;
+}
+
+.works_lead {
+  p {
+    margin: 0 auto 30px;
+  }
+
+  img {
+    width: 523px;
+    height: auto;
+    margin: 0 auto 50px;
+    display: block;
+  }
+
+  /* 青い丸（○）のリスト */
+  ul {
+    margin: 0 auto 60px;
+    line-height: 2;
+  }
+
+  ul li,
+  ol li {
+    position: relative;
+    padding-left: 16px;
+    font-weight: normal;
+  }
+
+  ol {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    counter-reset: item;
+  }
+
+  ol li::before {
+    counter-increment: item;
+    content: counter(item) ".";
+    position: absolute;
+    left: 0; /* これで "1." の左端がセルの左端（○と同じ位置）に揃う */
+    top: 0;
+  }
+
+  ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(1em - 4px);
+    width: 10px;
+    height: 10px;
+    border: 2px solid #0c66ab;
+    border-radius: 50%;
+    box-sizing: border-box;
+  }
+}
+
+/* テーブル */
+.works_table {
+  width: 940px;
+  margin: 0 auto 60px;
+  table-layout: fixed;
+  border-spacing: 0;
+
+  th,
+  td {
+    border: 1px solid #e0e0e0;
+    padding: 16px 12px;
+    text-align: center;
+  }
+
+  th {
+    background-color: #e3ebf1;
+    font-weight: bold;
+  }
+}
+
+.works_table th:not(:first-child) {
+  border-left: 1px solid #fff;
+}
+
+/* eMMC、NANDの書込み速度がスピードアップ */
+.works_chart {
+  p {
+    margin: 0 auto 20px;
+    color: #0c66ab;
+    font-size: 2.8rem;
+    font-weight: bold;
+  }
+
+  img {
+    width: 940px;
+    margin: 0 auto 50px;
+  }
+}
+
+/* バッファメモリに大容量128GB */
+.works_Features {
+  h4 {
+    margin: 0 auto 20px;
+    color: #0c66ab;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  p {
+    margin: 0 auto 50px;
+  }
+}
 
 /* ブレークポイント＝＝＝＝＝＝＝＝＝ */
 @media screen and (max-width: 640px) {
@@ -785,10 +1050,145 @@
     overflow-y: scroll;
     border-radius: 5px;
   }
-}
 
-/* 送信完了画面 */
-.thanks_lead {
-  width: 90%;
-  margin: 0 auto 120px;
+  /* 送信完了画面 */
+  .thanks_lead {
+    width: 90%;
+    margin: 0 auto 120px;
+  }
+
+  /* ---news--- */
+  /* カテゴリから探す */
+  .news_filter {
+    width: 90%;
+    text-align: left;
+    margin: 0 auto 30px;
+    display: block;
+  }
+
+  .filter_select {
+    margin: 10px auto;
+    display: block;
+    width: 100%;
+    height: 46px;
+    padding: 2px 10px;
+    border: 1px solid #d9d9d9;
+    border-radius: 5px;
+  }
+
+  /* レイアウト */
+  .news_layout {
+    width: 90%;
+    margin: 0 auto 10px;
+    display: block;
+
+    img {
+      width: 100%;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      font-size: 1.6rem;
+      margin-bottom: 30px;
+    }
+  }
+
+  /* ttl_com_12 ttl_com_3 */
+  .ttl_com_12 {
+    font-size: 1.4rem;
+    color: #000;
+  }
+
+  .ttl_com_13 {
+    font-size: 1.2rem;
+    width: 77px;
+    padding: 2px;
+    color: #fff;
+    background-color: #0c66ab;
+    text-align: center;
+  }
+
+  .ttl_com_12,
+  .ttl_com_13 {
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 15px;
+  }
+
+  /* news詳細 */
+  .news_detail {
+    width: 90%;
+    margin: 0 auto;
+
+    h2 {
+      font-size: 2.6rem;
+      margin-bottom: 80px;
+    }
+  }
+
+  .news_lead {
+    margin: 40px auto;
+    width: 100%;
+    height: auto;
+  }
+
+  /* ---works--- */
+  /* レイアウト */
+  .works_layout {
+    width: 90%;
+    margin: 0 auto 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 160px);
+    justify-content: space-between;
+  }
+
+  /* works詳細 */
+  .section_works {
+    width: 90%;
+    margin: 0 auto 120px;
+  }
+
+  .works_lead {
+    img {
+      width: 100%;
+    }
+
+    /* 青い丸（○）のリスト */
+    ul {
+      margin: 0 auto 60px;
+      line-height: 2;
+      font-size: 1.4rem;
+    }
+  }
+
+  /* テーブル */
+  .works_table {
+    width: 100%;
+    margin: 0 auto 60px;
+    display: block;
+    border-spacing: 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; /* iOSの慣性スクロール */
+
+    tr {
+      display: table;
+      width: 100%;
+      min-width: 940px;
+      table-layout: fixed;
+    }
+  }
+
+  .works_table th:not(:first-child) {
+    border-left: 1px solid #fff;
+  }
+
+  /* eMMC、NANDの書込み速度がスピードアップ */
+  .works_chart {
+    img {
+      width: 100%;
+      margin: 0 auto 50px;
+    }
+  }
+
+  /* 次ここから */
 }
